@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameArena</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Days+One&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg fixed-top py-3 chakra ">
+            <div class="container"> <i class="fa-solid fa-gamepad me-3 h4 m-0" style="color: #CBFE1C"></i> <a
+                    class="navbar-brand" href="#home">GameArena</a> <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span
+                        class="navbar-toggler-icon"></span> </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav gap-2 me-auto mb2- mb-lg-0">
+                        <li class="nav-item"> <a class="nav-link" aria-current="page" href="#hero">Home</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#our-games">OUR GAMES</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#what We Do">What We Do</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#our Team">Our Team</a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#contact Us">Contact Us</a> </li>
+                    </ul>
+                    <ul class="navbar-nav gap-2 ms-auto">
+                        <li class="nav-item"> <a class="nav-link" aria-current="page" href="#home"><i
+                                    class="fa-regular fa-bell"></i></a> </li>
+                        <li class="nav-item"> <a class="nav-link" href="#oUR GAMES"><i
+                                    class="fa-regular fa-message"></i></a> </li>
+                        <li class="nav-item"> <button class="p-2 ms pe-4 ps-4 rounded-3 transition-all cursor-pointer ">
+                                Sign In </button> </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="hero" class="con">
+            <div class="container py-5">
+                <div class="row py-5">
+                    <div class="col-12 col-lg-6">
+                        <div class="inner d-flex flex-column justify-content-start">
+                            <h1 class="text-white display-3 fw-bolder py-3">THE ULTIMATE <span
+                                    class="green-span">GAMING</span> EXPERIENCE</h1>
+                            <p class="fs-5 text-white-50">Join millions of gamers worldwide in the most competitive
+                                eSports tournaments. Experience
+                                next-level gaming with cutting-edge technology and endless possibilities.</p>
+                            <div class="hero-btn d-flex justify-content-start py-3 gap-2">
+                                <button>Start Gaming Now</button>
+                                <button class="glass">Watch Tournaments</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="inner-img d-flex flex-column justify-content-center align-items-center">
+                            <div class="img-hero position-relative">
+                                <img class="img-fluid" src="./images/hero-img.png" alt="">
+                                <div
+                                    class="float-span d-flex justify-content-center align-items-center gap-2 position-absolute bg-dark">
+                                    <i class="fa-solid fa-trophy fs-4" style="color: #CBFE1C"></i>
+                                    <div class="d-flex flex-column">
+                                        <span class="fs-6">Active Players</span>
+                                        <span class="fs-3">2.5M+</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="our-games" class="OUR-GAMES py-5">
+            <div class="container">
+                <div class="container-head py-5 text-center">
+                    <span>OUR GAMES</span>
+                    <h2 class="display-2 text-white fa-bold">Our Latest Games</h2>
+                </div>
+                <div id="gamesSlider" class="carousel slide">
+                    <div class="carousel-inner pb-5">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-4">
+
+                                <div class="col-md-6 col-12 col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-1.png" class="w-100 img-fluid"
+                                            alt="Latest Game 1" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-gamepad fs-6"
+                                                    style="color: var(--green-color);"></i>ADVENTURE</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-people-group fs-6"
+                                                    style="color: var(--green-color);"></i>MULTI
+                                                PLAYER</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4 position-absolute">Alien Companions</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-none d-md-block col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-2.png" class="w-100 img-fluid"
+                                            alt="Latest Game 2" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-flag-checkered fs-6"
+                                                    style="color: var(--green-color);"></i>RACING</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-bolt fs-6"
+                                                    style="color: var(--green-color);"></i>SCI-FI</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Cyber Run 2099</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 d-none d-md-none d-lg-block col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-3.png" class="w-100 img-fluid"
+                                            alt="Latest Game 3" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-brands fa-discord fs-6"
+                                                    style="color: var(--green-color);"></i>ACTION</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-microchip fs-6"
+                                                    style="color: var(--green-color);"></i>GEFORCE</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">The Legend of Zelda:
+                                            Tears of the Kingdom</span>
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="carousel-item ">
+                            <div class="row g-4">
+
+                                <div class="col-md-6 col-12 col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-4.png" class="w-100 img-fluid"
+                                            alt="Latest Game 4" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-shield-halved fs-6"
+                                                    style="color: var(--green-color);"></i>RPG</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-wand-magic-sparkles fs-6"
+                                                    style="color: var(--green-color);"></i>FANTASY</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Aetheria Chronicles
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-none d-md-block  col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-5.png" class="w-100 img-fluid"
+                                            alt="Latest Game 5" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-crosshairs fs-6"
+                                                    style="color: var(--green-color);"></i>SHOOTER</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-user-group fs-6"
+                                                    style="color: var(--green-color);"></i>CO-OP</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Warfront
+                                            Protocol</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 d-none d-md-none d-lg-block col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-6.png" class="w-100 img-fluid"
+                                            alt="Latest Game 6" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-dragon fs-6"
+                                                    style="color: var(--green-color);"></i>FOOTBALL</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-star fs-6"
+                                                    style="color: var(--green-color);"></i>FANTASY</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Shot Striker</span>
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="carousel-item ">
+                            <div class="row g-4">
+
+                                <div class="col-md-6 col-12 col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-7.png" class="w-100 img-fluid"
+                                            alt="Latest Game 7" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-trophy fs-6"
+                                                    style="color: var(--green-color);"></i>SPORTS</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-fire fs-6"
+                                                    style="color: var(--green-color);"></i>LEAGUE</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Epic Gaming
+                                            League</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 d-none d-md-block  col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-8.png" class="w-100 img-fluid"
+                                            alt="Latest Game 8" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-rocket fs-6"
+                                                    style="color: var(--green-color);"></i>SPACE</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-globe fs-6"
+                                                    style="color: var(--green-color);"></i>EXPLORATION</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Barren alien
+                                            worlds</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 d-none d-md-none d-lg-block col-lg-4">
+                                    <div class="card game-card">
+                                        <img src="./images/latest-games-9.png" class="w-100 img-fluid"
+                                            alt="Latest Game 9" />
+                                        <div
+                                            class="hover-span d-flex align-items-center justify-content-center position-absolute ">
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "><i
+                                                    class="fa-solid fa-hat-wizard fs-6"
+                                                    style="color: var(--green-color);"></i>ACTION</span>
+                                            <span class="d-flex gap-2 align-items-center justify-content-center "> <i
+                                                    class="fa-solid fa-dungeon fs-6"
+                                                    style="color: var(--green-color);"></i>FUTURISTIC</span>
+
+                                        </div>
+                                        <div class="lyer"></div>
+                                        <span class=" hover-botoom-span fs-4  position-absolute">Cloveland Quest</span>
+                                    </div>
+                                </div>
+
+
+
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <!-- Arrows -->
+                    <div class="carousel-btns">
+                        <button class="carousel-control-prev" aria-label="Previous slide" type="button"
+                            data-bs-target="#gamesSlider" data-bs-slide="prev">
+                            <span class="custom-arrow"><i class="fa-solid fa-arrow-left"></i></span>
+                        </button>
+
+                        <button class="carousel-control-next" aria-label="Next slide" type="button"
+                            data-bs-target="#gamesSlider" data-bs-slide="next">
+                            <span class="custom-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                        </button>
+
+                        <button class="view-btn">
+                            VIEW ALL GAMES
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="WHAT-WE-DO">
+            <div class="container">
+                <div class="container-head py-5 text-center">
+                    <span>WHAT WE DO</span>
+                    <h2 class="display-2 text-white fa-bold">More Than Just Games
+                        We Build Interactive Journeys</h2>
+                </div>
+                <div class="row gy-4">
+                    <div class="col-6 col-lg-3">
+                        <div class="icon-card d-flex flex-column gap-2 justify-content-center align-items-center">
+                            <div class="icon d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h3>PC Game</h3>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="icon-card d-flex flex-column gap-2 justify-content-center align-items-center">
+                            <div class="icon d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h3>PC Game</h3>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="img-card d-flex flex-column gap-2 justify-content-center align-items-center">
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="icon-card d-flex flex-column justify-content-center align-items-center">
+                            <div class="icon d-flex justify-content-center align-items-center mb-4">
+                                <i class="fa-solid fa-tv "></i>
+                            </div>
+                            <h3 class="m-0">PC Game</h3>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="icon-card d-flex flex-column gap-2 justify-content-center align-items-center">
+                            <div class="icon d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h3>PC Game</h3>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="img-card2 d-flex flex-column gap-2 justify-content-center align-items-center">
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="icon-card d-flex flex-column gap-2 justify-content-center align-items-center">
+                            <div class="icon d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h3>PC Game</h3>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <div class="icon-card d-flex flex-column gap-2 justify-content-center align-items-center">
+                            <div class="icon d-flex justify-content-center align-items-center">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h3>PC Game</h3>
+                            <span>Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
